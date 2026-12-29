@@ -1,6 +1,6 @@
 # Results
 
-16 experiments. Models are ranked by cross-validated C-index (higher is better).
+17 experiments. Models are ranked by cross-validated C-index (higher is better).
 The test columns come from patients that were never used to choose a model.
 IBS is the integrated Brier score (lower is better).
 
@@ -38,6 +38,6 @@ IBS is the integrated Brier score (lower is better).
 | Model | CV C-index | CV IBS | Test C-index | Test IBS | Best parameters | Exp |
 |---|---|---|---|---|---|---|
 | Cox elastic net | 0.709 ± 0.050 | 0.175 | 0.715 | 0.151 | `alpha=0.01, l1_ratio=0.5` | 8 |
+| Random survival forest | 0.705 ± 0.059 | 0.184 | 0.736 | 0.155 | `n_estimators=200, min_samples_leaf=0.0149, max_features=0.5` | 17 |
 | Cox PH (ridge) | 0.704 ± 0.052 | 0.177 | 0.709 | 0.155 | `alpha=0.1` | 4 |
-| Random survival forest | 0.700 ± 0.031 | 0.187 | 0.713 | 0.165 | `n_estimators=100, min_samples_leaf=0.03, max_features=sqrt` | 12 |
 | Gradient boosted Cox | 0.648 ± 0.061 | 0.219 | 0.686 | 0.164 | `n_estimators=100, learning_rate=0.1, max_depth=2, subsample=0.8` | 16 |

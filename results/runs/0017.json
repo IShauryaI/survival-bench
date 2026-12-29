@@ -1,0 +1,28 @@
+{
+  "number": 17,
+  "study": "search",
+  "dataset": "veterans",
+  "family": "rsf",
+  "params": {
+    "n_estimators": 200,
+    "min_samples_leaf": 0.0149,
+    "max_features": 0.5
+  },
+  "drop": null,
+  "train_share": 1.0,
+  "missing_share": 0.0,
+  "cv": {
+    "c_index": {
+      "mean": 0.7049,
+      "std": 0.0586
+    },
+    "ibs": {
+      "mean": 0.1844,
+      "std": 0.0138
+    }
+  },
+  "test": {
+    "c_index": 0.7357,
+    "ibs": 0.1551
+  }
+}
