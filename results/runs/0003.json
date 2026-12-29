@@ -1,0 +1,26 @@
+{
+  "number": 3,
+  "study": "baseline",
+  "dataset": "whas500",
+  "family": "cox",
+  "params": {
+    "alpha": 0.1
+  },
+  "drop": null,
+  "train_share": 1.0,
+  "missing_share": 0.0,
+  "cv": {
+    "c_index": {
+      "mean": 0.779,
+      "std": 0.0257
+    },
+    "ibs": {
+      "mean": 0.1479,
+      "std": 0.0122
+    }
+  },
+  "test": {
+    "c_index": 0.7331,
+    "ibs": 0.1465
+  }
+}

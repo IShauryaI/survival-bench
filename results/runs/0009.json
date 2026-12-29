@@ -1,0 +1,28 @@
+{
+  "number": 9,
+  "study": "baseline",
+  "dataset": "flchain",
+  "family": "rsf",
+  "params": {
+    "n_estimators": 100,
+    "min_samples_leaf": 0.03,
+    "max_features": "sqrt"
+  },
+  "drop": null,
+  "train_share": 1.0,
+  "missing_share": 0.0,
+  "cv": {
+    "c_index": {
+      "mean": 0.7851,
+      "std": 0.016
+    },
+    "ibs": {
+      "mean": 0.0923,
+      "std": 0.0036
+    }
+  },
+  "test": {
+    "c_index": 0.7858,
+    "ibs": 0.0927
+  }
+}

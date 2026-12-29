@@ -1,0 +1,28 @@
+{
+  "number": 11,
+  "study": "baseline",
+  "dataset": "whas500",
+  "family": "rsf",
+  "params": {
+    "n_estimators": 100,
+    "min_samples_leaf": 0.03,
+    "max_features": "sqrt"
+  },
+  "drop": null,
+  "train_share": 1.0,
+  "missing_share": 0.0,
+  "cv": {
+    "c_index": {
+      "mean": 0.7703,
+      "std": 0.0188
+    },
+    "ibs": {
+      "mean": 0.1532,
+      "std": 0.011
+    }
+  },
+  "test": {
+    "c_index": 0.7346,
+    "ibs": 0.1494
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "number": 15,
+  "study": "baseline",
+  "dataset": "whas500",
+  "family": "gbsa",
+  "params": {
+    "n_estimators": 100,
+    "learning_rate": 0.1,
+    "max_depth": 2,
+    "subsample": 0.8
+  },
+  "drop": null,
+  "train_share": 1.0,
+  "missing_share": 0.0,
+  "cv": {
+    "c_index": {
+      "mean": 0.7706,
+      "std": 0.0287
+    },
+    "ibs": {
+      "mean": 0.1508,
+      "std": 0.0133
+    }
+  },
+  "test": {
+    "c_index": 0.7506,
+    "ibs": 0.1471
+  }
+}

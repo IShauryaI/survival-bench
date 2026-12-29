@@ -1,0 +1,27 @@
+{
+  "number": 5,
+  "study": "baseline",
+  "dataset": "flchain",
+  "family": "coxnet",
+  "params": {
+    "alpha": 0.01,
+    "l1_ratio": 0.5
+  },
+  "drop": null,
+  "train_share": 1.0,
+  "missing_share": 0.0,
+  "cv": {
+    "c_index": {
+      "mean": 0.7955,
+      "std": 0.0153
+    },
+    "ibs": {
+      "mean": 0.0872,
+      "std": 0.0033
+    }
+  },
+  "test": {
+    "c_index": 0.7914,
+    "ibs": 0.0893
+  }
+}

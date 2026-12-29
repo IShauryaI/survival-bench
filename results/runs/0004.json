@@ -1,0 +1,26 @@
+{
+  "number": 4,
+  "study": "baseline",
+  "dataset": "veterans",
+  "family": "cox",
+  "params": {
+    "alpha": 0.1
+  },
+  "drop": null,
+  "train_share": 1.0,
+  "missing_share": 0.0,
+  "cv": {
+    "c_index": {
+      "mean": 0.7039,
+      "std": 0.0516
+    },
+    "ibs": {
+      "mean": 0.1768,
+      "std": 0.0154
+    }
+  },
+  "test": {
+    "c_index": 0.7092,
+    "ibs": 0.1547
+  }
+}
