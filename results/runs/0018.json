@@ -1,0 +1,23 @@
+{
+  "number": 18,
+  "study": "ablation",
+  "dataset": "gbsg2",
+  "family": "coxnet",
+  "params": {
+    "alpha": 0.01,
+    "l1_ratio": 0.5
+  },
+  "drop": "age",
+  "train_share": 1.0,
+  "missing_share": 0.0,
+  "cv": {
+    "c_index": {
+      "mean": 0.6489,
+      "std": 0.0288
+    },
+    "ibs": {
+      "mean": 0.1642,
+      "std": 0.0097
+    }
+  }
+}
