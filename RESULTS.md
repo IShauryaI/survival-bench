@@ -1,6 +1,6 @@
 # Results
 
-19 experiments. Models are ranked by cross-validated C-index (higher is better).
+20 experiments. Models are ranked by cross-validated C-index (higher is better).
 The test columns come from patients that were never used to choose a model.
 IBS is the integrated Brier score (lower is better).
 
@@ -57,3 +57,11 @@ Change in CV C-index against the same model with all data. Largest drop first.
 | Dataset | Model | Training patients | CV C-index | Change | Exp |
 |---|---|---|---|---|---|
 | flchain | Random survival forest | 75% | 0.784 | -0.001 | 19 |
+
+## How missing values hurt
+
+Change in CV C-index against the same model with all data. Largest drop first.
+
+| Dataset | Model | Values missing | CV C-index | Change | Exp |
+|---|---|---|---|---|---|
+| veterans | Cox elastic net | 30% | 0.648 | -0.061 | 20 |

@@ -1,0 +1,23 @@
+{
+  "number": 20,
+  "study": "missing",
+  "dataset": "veterans",
+  "family": "coxnet",
+  "params": {
+    "alpha": 0.01,
+    "l1_ratio": 0.5
+  },
+  "drop": null,
+  "train_share": 1.0,
+  "missing_share": 0.3,
+  "cv": {
+    "c_index": {
+      "mean": 0.648,
+      "std": 0.0716
+    },
+    "ibs": {
+      "mean": 0.209,
+      "std": 0.0315
+    }
+  }
+}
